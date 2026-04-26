@@ -214,7 +214,6 @@ How to Run / Test
 4. Run behavioral simulation.
 5. Inspect the PC, instruction, ALU result, register write-back, memory values, forwarding signals, stall signal, and branch outcome.
 6. Verify the expected register and memory outputs.
-7. Program the Nexys A7 board if FPGA testing is required.
 
 Release Notes
 -------------
@@ -231,9 +230,3 @@ What works:
 - Single shared memory operation
 - RV32M multiplication/division bonus feature
 - Python random test program generator bonus feature
-
-
-Authors
--------
-Omar Azmy
-Saif Hashish
